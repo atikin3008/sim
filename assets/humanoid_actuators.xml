@@ -1,0 +1,16 @@
+<mujoco>
+  <actuator>
+    <motor name="torso_pitch_act" joint="torso_pitch" gear="80"/>
+    <motor name="head_yaw_act" joint="head_yaw" gear="40"/>
+    <motor name="lshoulder_act" joint="lshoulder" gear="50"/>
+    <motor name="lelbow_act" joint="lelbow" gear="40"/>
+    <motor name="rshoulder_act" joint="rshoulder" gear="50"/>
+    <motor name="relbow_act" joint="relbow" gear="40"/>
+    <motor name="lhip_act" joint="lhip" gear="120"/>
+    <motor name="lknee_act" joint="lknee" gear="80"/>
+    <motor name="lankle_act" joint="lankle" gear="40"/>
+    <motor name="rhip_act" joint="rhip" gear="120"/>
+    <motor name="rknee_act" joint="rknee" gear="80"/>
+    <motor name="rankle_act" joint="rankle" gear="40"/>
+  </actuator>
+</mujoco>

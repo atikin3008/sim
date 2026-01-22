@@ -1,0 +1,56 @@
+<mujoco>
+  <worldbody>
+    <body name="humanoid" pos="-2 0 1.05">
+      <joint name="humanoid_root" type="free" damping="0.05"/>
+      <geom name="pelvis" type="capsule" fromto="0 0 0 0 0 0.25" size="0.09" rgba="0.75 0.6 0.5 1"/>
+      <body name="torso" pos="0 0 0.25">
+        <joint name="torso_pitch" type="hinge" axis="0 1 0" range="-30 30"/>
+        <geom name="torso_geom" type="capsule" fromto="0 0 0 0 0 0.35" size="0.08" rgba="0.75 0.6 0.5 1"/>
+        <body name="head" pos="0 0 0.4">
+          <joint name="head_yaw" type="hinge" axis="0 0 1" range="-45 45"/>
+          <geom name="head_geom" type="sphere" size="0.11" rgba="0.85 0.75 0.65 1"/>
+        </body>
+        <body name="arm_left" pos="0 0.18 0.3">
+          <joint name="lshoulder" type="hinge" axis="0 1 0" range="-80 80"/>
+          <geom name="lupperarm" type="capsule" fromto="0 0 0 0 0.3 0" size="0.045" rgba="0.6 0.6 0.85 1"/>
+          <body name="lforearm" pos="0 0.3 0">
+            <joint name="lelbow" type="hinge" axis="0 1 0" range="-90 0"/>
+            <geom name="lforearm_geom" type="capsule" fromto="0 0 0 0 0.25 0" size="0.04" rgba="0.6 0.6 0.85 1"/>
+          </body>
+        </body>
+        <body name="arm_right" pos="0 -0.18 0.3">
+          <joint name="rshoulder" type="hinge" axis="0 1 0" range="-80 80"/>
+          <geom name="rupperarm" type="capsule" fromto="0 0 0 0 -0.3 0" size="0.045" rgba="0.6 0.6 0.85 1"/>
+          <body name="rforearm" pos="0 -0.3 0">
+            <joint name="relbow" type="hinge" axis="0 1 0" range="0 90"/>
+            <geom name="rforearm_geom" type="capsule" fromto="0 0 0 0 -0.25 0" size="0.04" rgba="0.6 0.6 0.85 1"/>
+          </body>
+        </body>
+      </body>
+      <body name="leg_left" pos="0 0.09 -0.02">
+        <joint name="lhip" type="hinge" axis="0 1 0" range="-60 40"/>
+        <geom name="lthigh" type="capsule" fromto="0 0 0 0 0 -0.4" size="0.07" rgba="0.75 0.6 0.5 1"/>
+        <body name="lshin" pos="0 0 -0.4">
+          <joint name="lknee" type="hinge" axis="0 1 0" range="-100 0"/>
+          <geom name="lshin_geom" type="capsule" fromto="0 0 0 0 0 -0.35" size="0.06" rgba="0.75 0.6 0.5 1"/>
+          <body name="lfoot" pos="0 0 -0.35">
+            <joint name="lankle" type="hinge" axis="1 0 0" range="-30 30"/>
+            <geom name="lfoot_geom" type="box" size="0.08 0.05 0.025" pos="0.05 0 -0.025" rgba="0.3 0.2 0.2 1"/>
+          </body>
+        </body>
+      </body>
+      <body name="leg_right" pos="0 -0.09 -0.02">
+        <joint name="rhip" type="hinge" axis="0 1 0" range="-60 40"/>
+        <geom name="rthigh" type="capsule" fromto="0 0 0 0 0 -0.4" size="0.07" rgba="0.75 0.6 0.5 1"/>
+        <body name="rshin" pos="0 0 -0.4">
+          <joint name="rknee" type="hinge" axis="0 1 0" range="-100 0"/>
+          <geom name="rshin_geom" type="capsule" fromto="0 0 0 0 0 -0.35" size="0.06" rgba="0.75 0.6 0.5 1"/>
+          <body name="rfoot" pos="0 0 -0.35">
+            <joint name="rankle" type="hinge" axis="1 0 0" range="-30 30"/>
+            <geom name="rfoot_geom" type="box" size="0.08 0.05 0.025" pos="0.05 0 -0.025" rgba="0.3 0.2 0.2 1"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

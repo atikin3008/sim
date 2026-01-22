@@ -1,0 +1,24 @@
+<mujoco>
+  <worldbody>
+    <body name="car" pos="0 0 0.25">
+      <joint name="car_free" type="free" damping="0.1"/>
+      <geom name="car_chassis" type="box" size="0.5 0.3 0.1" mass="80" rgba="0.25 0.25 0.3 1"/>
+      <body name="wheel_fl" pos="0.45 0.3 -0.08">
+        <joint name="hinge_fl" type="hinge" axis="0 1 0" damping="0.02"/>
+        <geom name="geom_fl" type="sphere" size="0.12" mass="4" rgba="0.05 0.05 0.05 1"/>
+      </body>
+      <body name="wheel_fr" pos="0.45 -0.3 -0.08">
+        <joint name="hinge_fr" type="hinge" axis="0 1 0" damping="0.02"/>
+        <geom name="geom_fr" type="sphere" size="0.12" mass="4" rgba="0.05 0.05 0.05 1"/>
+      </body>
+      <body name="wheel_rl" pos="-0.45 0.3 -0.08">
+        <joint name="hinge_rl" type="hinge" axis="0 1 0" damping="0.02"/>
+        <geom name="geom_rl" type="sphere" size="0.12" mass="4" rgba="0.05 0.05 0.05 1"/>
+      </body>
+      <body name="wheel_rr" pos="-0.45 -0.3 -0.08">
+        <joint name="hinge_rr" type="hinge" axis="0 1 0" damping="0.02"/>
+        <geom name="geom_rr" type="sphere" size="0.12" mass="4" rgba="0.05 0.05 0.05 1"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

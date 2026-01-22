@@ -1,0 +1,9 @@
+<mujoco>
+  <actuator>
+    <!-- Quadcopter thrusters: forces applied upward at each rotor site -->
+    <general name="quad_t1" site="rotor1" gear="0 0 0 0 0 1" ctrllimited="true" ctrlrange="0 25"/>
+    <general name="quad_t2" site="rotor2" gear="0 0 0 0 0 1" ctrllimited="true" ctrlrange="0 25"/>
+    <general name="quad_t3" site="rotor3" gear="0 0 0 0 0 1" ctrllimited="true" ctrlrange="0 25"/>
+    <general name="quad_t4" site="rotor4" gear="0 0 0 0 0 1" ctrllimited="true" ctrlrange="0 25"/>
+  </actuator>
+</mujoco>

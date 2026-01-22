@@ -1,0 +1,8 @@
+<mujoco>
+  <actuator>
+    <motor name="wheel_fl_motor" joint="hinge_fl" gear="120"/>
+    <motor name="wheel_fr_motor" joint="hinge_fr" gear="120"/>
+    <motor name="wheel_rl_motor" joint="hinge_rl" gear="120"/>
+    <motor name="wheel_rr_motor" joint="hinge_rr" gear="120"/>
+  </actuator>
+</mujoco>

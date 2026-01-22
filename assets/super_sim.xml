@@ -1,0 +1,10 @@
+<mujoco model="super_sim">
+  <include file="common.xml"/>
+  <include file="world.xml"/>
+  <include file="car.xml"/>
+  <include file="humanoid.xml"/>
+  <include file="quad.xml"/>
+  <include file="car_actuators.xml"/>
+  <include file="humanoid_actuators.xml"/>
+  <include file="quad_actuators.xml"/>
+</mujoco>

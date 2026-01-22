@@ -1,0 +1,12 @@
+<mujoco>
+  <worldbody>
+    <body name="quad" pos="2 0 1.6">
+      <joint name="quad_free" type="free" damping="0.05"/>
+      <geom name="quad_body" type="box" size="0.12 0.12 0.04" mass="2" rgba="0.25 0.6 0.8 1"/>
+      <site name="rotor1" pos="0.25 0.25 0" size="0.04"/>
+      <site name="rotor2" pos="-0.25 0.25 0" size="0.04"/>
+      <site name="rotor3" pos="-0.25 -0.25 0" size="0.04"/>
+      <site name="rotor4" pos="0.25 -0.25 0" size="0.04"/>
+    </body>
+  </worldbody>
+</mujoco>
